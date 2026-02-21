@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "FetLife Event Visibility Checker",
+  "version": "1.0",
+  "description": "Shows a toast indicating whether a FetLife event is publicly accessible.",
+  "host_permissions": [
+    "https://fetlife.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://fetlife.com/events/20*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
