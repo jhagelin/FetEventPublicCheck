@@ -8,7 +8,11 @@
   ],
   "content_scripts": [
     {
-      "matches": ["https://fetlife.com/events/20*"],
+      "matches": [
+        "https://fetlife.com/events/20*",
+        "https://fetlife.com/events/near*",
+        "https://fetlife.com/events/virtual*"
+      ],
       "js": ["content.js"],
       "run_at": "document_idle"
     }
